@@ -1,0 +1,36 @@
+h1{
+    color: #9F7A8F;
+    margin: 40px auto;
+}
+body{
+    background-color: #FBEAD6;
+} 
+#calcBtn{
+    color: #FF5500;
+    background-color: #fdf10f50;
+    border: 1px solid black;
+    padding: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+#calcBtn:hover{
+    background-color: #FF5500;
+    color: #fdf10fd3
+}
+.calculator{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 20px;
+    max-width: 450px;
+    margin: 40px auto;
+}
+input{
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 25px;
+}
+p{
+    margin: 40px auto;
+}
